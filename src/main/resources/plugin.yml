@@ -1,0 +1,16 @@
+name: GrzybcioWhitelist
+version: 1.0
+main: pl.grzybcio.whitelist.GrzybcioWhitelist
+api-version: '1.21'
+authors: [Grzybcio]
+description: Discord whitelist integration (Paper/Spigot 1.21 - 26.1.2).
+commands:
+  grzybciowhitelist:
+    description: Glowna komenda pluginu GrzybcioWhitelist
+    usage: /grzybciowhitelist <reload>
+    permission: grzybciowhitelist.reload
+    permission-message: Nie masz uprawnien!
+permissions:
+  grzybciowhitelist.reload:
+    description: Pozwala przeladowac plugin
+    default: op

@@ -1,0 +1,13 @@
+# GrzybcioWhitelist Configuration
+# Wspierane serwery: Paper/Spigot 1.21.x - 26.1.x (Java 21+)
+
+# Discord Bot Token
+discord-token: "YOUR_TOKEN_HERE"
+
+# Channel ID where the bot listens for nicknames
+channel-id: "000000000000000000"
+
+messages:
+  success: "Dodano gracza {player} do whitelisty!"
+  already-whitelisted: "Gracz {player} jest już na whiteliście."
+  error: "Wystąpił błąd podczas dodawania gracza {player}."
